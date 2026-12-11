@@ -4,7 +4,6 @@ foot
 firefox
 flatpak
 freerdp
-gammastep
 gnome-themes-extra
 gtk-vnc
 keepassxc
@@ -30,6 +29,7 @@ ttf-nerd-fonts-symbols-mono
 waybar
 webkit2gtk-4.1
 wl-clipboard
+wlsunset
 wofi
 wpaperd
 xarchiver
